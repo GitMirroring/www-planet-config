@@ -13,7 +13,7 @@ language = en
 # date_format: strftime format for the default 'date' template variable
 # new_date_format: strftime format for the 'new_date' template variable
 # cache_directory: Where cached feeds are stored. Add your 2letter Language code
-output_dir = www
+output_dir = infra/www
 date_format = %d %B, %Y %I:%M%p
 new_date_format = %B %d, %Y
 cache_directory = cache/main
@@ -30,7 +30,7 @@ spider_threads = 15
 #spider_threads = 1
 
 # template_files: Space-separated list of output template files
-template_files = git/debian/templates/index.html.dj git/debian/templates/atom.xml.dj git/debian/templates/rss20.xml.dj git/debian/templates/rss10.xml.dj git/debian/templates/opml.xml.dj git/debian/templates/foafroll.xml.dj
+template_files = infra/templates/index.html.dj infra/templates/atom.xml.dj infra/templates/rss20.xml.dj infra/templates/rss10.xml.dj infra/templates/opml.xml.dj infra/templates/foafroll.xml.dj
 
 # The following provide defaults for each template:
 # items_per_page: How many items to put on each page
@@ -46,12 +46,12 @@ encoding = utf-8
 # locale = C
 
 filters = remove-trackers-and-ads.plugin
-filter_directories = code/filters
+filter_directories = infra/filters
 
-[git/debian/templates/index.html.tmpl]
+[infra/templates/index.html.tmpl]
 date_format = %I:%M%P
 
-[git/debian/templates/index.html.dj]
+[infra/templates/index.html.dj]
 date_format = %I:%M%P
 
 
